@@ -28,7 +28,7 @@ JSONL files with `question`, `context` and `answer` fields:
 {"question": "...", "context": "...", "answer": "..."}
 ```
 
-The DuReaderQG dataset is not included in this repository; update the dataset paths at the top of `train.py` before training.
+The DuReaderQG dataset is not included in this repository; place the files under `./data/DuReaderQG/` (or update the paths in `train.py`) before training.
 
 ## Quick start
 
