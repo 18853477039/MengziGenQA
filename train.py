@@ -10,10 +10,7 @@ from transformers import (
 )
 from datasets import Dataset
 
-# 设置HTTP和HTTPS代理
-os.environ['HTTP_PROXY'] = 'http://192.168.1.7:7890'
-os.environ['HTTPS_PROXY'] = 'http://192.168.1.7:7890'
-os.environ['ALL_PROXY'] = 'http://192.168.1.7:7890'
+# 如需要代理，请在运行前通过环境变量 HTTP_PROXY / HTTPS_PROXY 设置
 
 # 设置Hugging Face镜像源
 os.environ['HF_ENDPOINT'] = 'https://hf-mirror.com'
@@ -62,8 +59,8 @@ def main():
         return
     
     # 2. 加载数据集
-    train_data = load_dataset('/home/jishoukai/PycharmProjects/MengziGenQA/data/DuReaderQG/train.json')
-    dev_data = load_dataset('/home/jishoukai/PycharmProjects/MengziGenQA/data/DuReaderQG/dev.json')
+    train_data = load_dataset('./data/DuReaderQG/train.json')
+    dev_data = load_dataset('./data/DuReaderQG/dev.json')
     
     # 3. 转换为Dataset对象
     train_dataset = Dataset.from_list(train_data)
